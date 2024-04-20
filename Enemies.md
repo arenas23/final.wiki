@@ -1,5 +1,7 @@
 Enemies need several configurations in the Unity Editor to work properly, an enemy needs:
 
+![Enemy components in Unity Editor](https://github.com/arenas23/final/blob/Felipe/Wiki_media/Enemy_Components.jpg)
+
 * Animator
 * Capsule collider
 * Nav Mesh Agent
@@ -10,6 +12,7 @@ Enemies need several configurations in the Unity Editor to work properly, an ene
 
 Enemies are controlled with a State Machine design pattern, there are just 3 states in the current implementation, but it is highly scalable. The diagram for the enemies is this:
 
+![State Machine Design](https://github.com/arenas23/final/blob/Felipe/Wiki_media/Enemy_State_Machine.jpg)
 
 Here are the description for the scripts that the enemies use:
 
