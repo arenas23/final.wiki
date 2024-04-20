@@ -1,0 +1,1 @@
+Here are all the scripts and a breif explain of the player mechanics.
